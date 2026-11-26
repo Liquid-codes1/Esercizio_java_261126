@@ -5,6 +5,7 @@ public class QuotationTest {
 		
 		Quotation myQuotation = new Quotation(); // istanzio,,,
 		
+		myQuotation.quote = "So programmare in Java!";
 		myQuotation.display(); // invoco il metodo dell'istanza
 	}
 }
